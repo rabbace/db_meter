@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "dB Meter",
+    "slug": "db-meter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0a1a"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.dbmeter.app",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Ortam ses seviyesini ölçmek için mikrofon erişimi gereklidir."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0a1a"
+      },
+      "package": "com.dbmeter.app",
+      "permissions": ["android.permission.RECORD_AUDIO"]
+    },
+    "plugins": [
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Ortam ses seviyesini ölçmek için mikrofon erişimi gereklidir."
+        }
+      ]
+    ],
+    "scheme": "dbmeter",
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
